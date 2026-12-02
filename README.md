@@ -1,2 +1,4 @@
-# gta-studio
-GTA Studio Mobile - Editor de gameplay, captura de frames e criação de conteúdo para TikTok.
+# Krüger Investimentos V1.0
+Publique somente index.html e este README em um repositório GitHub. Em Settings > Pages, escolha Deploy from a branch, main / root. Abra a URL publicada. Na aba Dados importe o JSON privado fornecido separadamente. Nunca envie esse JSON ao GitHub. Faça backup regularmente.
+
+Versão local: sem login, sincronização, API ou cotações automáticas. Histórico importado e posições iniciais baseadas nos resumos da planilha, não recalculadas a partir do histórico. Confirme posições, custos e cotações com extratos. Bitcoin zerado por informação do usuário, sem inventar venda. Histórico de remessas BTC usa quantidade BTC original. Vendas internacionais: unidade da coluna original deve ser conferida. Arquivo privado contém valores armazenados das abas originais, não fórmulas. Preserve o Excel original. Renda fixa exige cadastro manual; simulador prefixado sem cupom é teórico. Não há TIR, cálculo fiscal completo, resgates de renda fixa, edição de histórico ou IA integrada nesta versão. Diagnóstico por regras e relatório para copiar ao ChatGPT. Não é recomendação financeira.
